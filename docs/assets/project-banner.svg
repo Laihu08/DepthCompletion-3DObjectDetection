@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="268" viewBox="0 0 880 268" role="img" aria-labelledby="title desc">
+<title id="title">Depth Completion</title><desc id="desc">Fuse sparse LiDAR and RGB for 3D object detection. LiDAR + RGB → Fill sparse depth → Detect objects.</desc>
+<rect x="1" y="1" width="878" height="266" rx="14" fill="#f8f7f3" stroke="#d7d9dd"/>
+<path d="M38 41h20" stroke="#007689" stroke-width="4" stroke-linecap="round"/>
+<text x="70" y="46" font-family="ui-monospace,monospace" font-size="14" font-weight="700" letter-spacing="1.7" fill="#007689">MASTER’S THESIS / COMPUTER VISION</text>
+<text x="38" y="109" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="48" font-weight="750" letter-spacing="-1.3" fill="#171d26">Depth Completion</text>
+<text x="39" y="148" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" fill="#434b56">Fuse sparse LiDAR and RGB for 3D object detection</text>
+<path d="M38 172h804" stroke="#d7d9dd"/>
+<rect x="38" y="193" width="254.66666666666666" height="41" rx="8" fill="#fff" stroke="#d7d9dd"/><text x="165.33333333333331" y="219" text-anchor="middle" font-family="ui-monospace,monospace" font-size="15" fill="#252a34">LiDAR + RGB</text><path d="M296.66666666666663 214h11m-4 -4 4 4-4 4" fill="none" stroke="#68727f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="312.66666666666663" y="193" width="254.66666666666666" height="41" rx="8" fill="#fff" stroke="#d7d9dd"/><text x="439.99999999999994" y="219" text-anchor="middle" font-family="ui-monospace,monospace" font-size="15" fill="#252a34">Fill sparse depth</text><path d="M571.3333333333333 214h11m-4 -4 4 4-4 4" fill="none" stroke="#68727f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="587.3333333333333" y="193" width="254.66666666666666" height="41" rx="8" fill="#007689" stroke="#007689"/><text x="714.6666666666666" y="219" text-anchor="middle" font-family="ui-monospace,monospace" font-size="15" fill="#fff">Detect objects</text>
+</svg>
