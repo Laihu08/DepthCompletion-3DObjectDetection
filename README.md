@@ -1,5 +1,9 @@
 <h1 align="center">Depth Completion for 3D Object Detection</h1>
 
+<p align="center">
+  <img src="docs/assets/project-banner.svg" width="880" alt="Depth Completion: Fuse sparse LiDAR and RGB for 3D object detection">
+</p>
+
 ![image](https://github.com/user-attachments/assets/269ca28a-7623-4ce6-81b5-43a7b09c23c5)
 
 *A deep learning-based approach for multi-modal 3D object detection using LiDAR and RGB images.*
