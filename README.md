@@ -135,6 +135,18 @@ python scripts/main.py
 
 ---
 
+## 🙏 Credits
+Most of the code in this repository comes from two open-source projects:
+
+- **[PENet](https://github.com/JUGGHM/PENet_ICRA2021)** (Hu et al., *Towards Precise and Efficient Image Guided Depth Completion*, ICRA 2021): the network (`model.py`, `basic.py`, `CoordConv.py`), data loading, metrics, helpers, visualisation and the main script.
+- **[Self-supervised Sparse-to-Dense](https://github.com/fangchangma/self-supervised-depth-completion)** (Ma et al., ICRA 2019): `inverse_warp.py`, and the codebase PENet builds on.
+
+This repository adds `RGB_to_SLIC.py`, `Cropping.py` and `generate_lidar_from_depth.py`, plus changes to the loss functions in `criteria.py`.
+
+Please cite the original papers if you use this code. Their licence notice is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+---
+
 ## 📜 Citation
 If you use this work in your research, please cite:
 ```bibtex
@@ -149,7 +161,7 @@ If you use this work in your research, please cite:
 ---
 
 ## 📄 License
-This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details. Third-party code keeps its original notice, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ---
 
